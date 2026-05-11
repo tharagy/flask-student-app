@@ -22,7 +22,7 @@ def student(name):
 
 @app.route("/square/<int:number>")
 def square(number):
-    result = number* number
+    result = number * number
     return "<h1>Square is {result}</h1>"
 
 
