@@ -8,16 +8,22 @@ def home():
 
 @app.route("/about")
 def about():
-    return "This is about page"
+    return "<h1>This is about page</h1>"
 
 @app.route("/contact")
 def contact():
-    return "This is contact page"
+    return "<h1>This is contact page</h1>"
 
 
 @app.route("/student/<name>")
 def student(name):
-    return f"Hello {name} Welcome to flask"
+    return f"<h1>Hello {name} Welcome to flask<h1>"
+
+
+@app.route("/square/<int:number>")
+def square(number):
+    result = number* number
+    return "<h1>Square is {result}</h1>"
 
 
 
