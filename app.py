@@ -19,11 +19,19 @@ def contact():
 def student(name):
     return f"<h1>Hello {name} Welcome to flask<h1>"
 
-
-@app.route("/square/<int:number>")
+@app.route('/square/<int:number>')
 def square(number):
     result = number * number
-    return "<h1>Square is {result}</h1>"
+    return f'Square is {result}'
+
+@app.route('/round/<int:number>')
+def round(number):
+    result = number ** 3
+    return f'round is {result}'
+
+@app.route('/greet/<name>/<int:age>')
+def greet(name, age):
+    return f'Hi {name}! You are {age} years old.'
 
 
 
